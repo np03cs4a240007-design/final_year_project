@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment files (never commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+coverage/
+
+# Uploaded files (development image storage)
+server/uploads/*
+!server/uploads/.gitkeep
+# Private condition-report evidence (never public, never committed)
+server/private-uploads/
+
+# Logs and OS/editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+backups/

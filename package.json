@@ -1,0 +1,40 @@
+{
+  "name": "equipshare",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "EquipShare: an equipment sharing and rental management system.",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c green,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "test": "npm test -w server",
+    "db:start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-mysql-local.ps1",
+    "db:migrate": "npm run db:migrate -w server",
+    "db:status": "npm run db:status -w server",
+    "db:reset": "npm run db:reset -w server --",
+    "db:seed": "npm run db:seed -w server",
+    "db:seed:catalogue": "npm run db:seed:catalogue -w server --",
+    "admin:create": "npm run admin:create -w server --",
+    "check": "node scripts/check-setup.mjs",
+    "test:client": "npm test -w client",
+    "test:isolated": "node scripts/test-isolated.mjs",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "concurrently": "^9.1.0",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react": "^7.37.3",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "globals": "^15.14.0"
+  }
+}

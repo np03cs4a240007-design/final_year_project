@@ -1,0 +1,7 @@
+# Keep line endings consistent across Windows/macOS/Linux checkouts.
+# Migration checksums are computed on LF-normalised content, but this keeps diffs clean too.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
