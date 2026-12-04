@@ -1,0 +1,560 @@
+{
+  "cordless-drill": {
+    "title": "File:Cordless drill Metabo BS 14,4 Li.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Cordless_drill_Metabo_BS_14,4_Li.JPG",
+    "author": "Загрузкафайла",
+    "license": "CC0"
+  },
+  "impact-driver": {
+    "title": "File:ImpactDriverWithBits.png",
+    "source": "https://commons.wikimedia.org/wiki/File:ImpactDriverWithBits.png",
+    "author": "Hooperbloob at English Wikipedia",
+    "license": "Public domain"
+  },
+  "jigsaw": {
+    "title": "File:Black and Decker JS600 loaded.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_Decker_JS600_loaded.jpg",
+    "author": "National Institute for Occupational Safety and Health",
+    "license": "Public domain"
+  },
+  "reciprocating-saw": {
+    "title": "File:Reciprocating Saw.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Reciprocating_Saw.JPG",
+    "author": "Junglecat",
+    "license": "Public domain"
+  },
+  "orbital-sander": {
+    "title": "File:Random orbit sander.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Random_orbit_sander.jpg",
+    "author": "Dave Pape",
+    "license": "Public domain"
+  },
+  "belt-sander": {
+    "title": "File:Black and Decker DS321 unloaded.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_Decker_DS321_unloaded.jpg",
+    "author": "National Institute for Occupational Safety and Health",
+    "license": "Public domain"
+  },
+  "nail-gun": {
+    "title": "File:Nail gun sweden 20030918.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nail_gun_sweden_20030918.jpg",
+    "author": "Jonas Bergsten",
+    "license": "Public domain"
+  },
+  "chainsaw": {
+    "title": "File:Alpina A-90 chainsaw, right.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alpina_A-90_chainsaw,_right.jpg",
+    "author": "Arp",
+    "license": "CC0"
+  },
+  "table-saw": {
+    "title": "File:Table saw.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Table_saw.jpg",
+    "author": "Gikü",
+    "license": "CC0"
+  },
+  "rotary-hammer": {
+    "title": "File:Saturday is working day.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Saturday_is_working_day.JPG",
+    "author": "Dmitry G",
+    "license": "Public domain"
+  },
+  "welding-machine": {
+    "title": "File:Welding power supply-Miller-Syncrowave350LX-front-triddle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Welding_power_supply-Miller-Syncrowave350LX-front-triddle.jpg",
+    "author": "unknown",
+    "license": "Public domain"
+  },
+  "dslr-camera": {
+    "title": "File:Sony DSLR A300-1.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_DSLR_A300-1.JPG",
+    "author": "B C Otto",
+    "license": "Public domain"
+  },
+  "mirrorless-camera": {
+    "title": "File:Adapted Lens on Mirrorless Camera (side view).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Adapted_Lens_on_Mirrorless_Camera_(side_view).jpg",
+    "author": "Hallo3800",
+    "license": "CC0"
+  },
+  "prime-lens": {
+    "title": "File:50mm lens kr10 Ricoh Well used.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:50mm_lens_kr10_Ricoh_Well_used.jpg",
+    "author": "Solarence",
+    "license": "CC0"
+  },
+  "tripod": {
+    "title": "File:Camera tripod on a beach (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Camera_tripod_on_a_beach_(Unsplash).jpg",
+    "author": "Nikola Jovanovic danteov_seen",
+    "license": "CC0"
+  },
+  "drone": {
+    "title": "File:Quadcopter camera drone in flight.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg",
+    "author": "Josh Sorenson",
+    "license": "CC0"
+  },
+  "mountain-bike": {
+    "title": "File:Bike-Arkus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bike-Arkus.jpg",
+    "author": "Kasahacker",
+    "license": "Public domain"
+  },
+  "binoculars": {
+    "title": "File:Navy binoculars.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Navy_binoculars.jpg",
+    "author": "U.S. Navy photo by Airman Ricardo J. Reyes.",
+    "license": "Public domain"
+  },
+  "power-station": {
+    "title": "File:Arthur Tarkhanyan Centre - Solar panel (June 2023).JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthur_Tarkhanyan_Centre_-_Solar_panel_(June_2023).JPG",
+    "author": "Benoît Prieur",
+    "license": "CC0"
+  },
+  "snow-boots": {
+    "title": "File:Crampon.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Crampon.JPG",
+    "author": "Dbaisley at English Wikipedia",
+    "license": "Public domain"
+  },
+  "portable-grill": {
+    "title": "File:Weber Q1400.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Weber_Q1400.png",
+    "author": "Tourni Abha",
+    "license": "CC0"
+  },
+  "wheelbarrow": {
+    "title": "File:Wheelbarrow-from-Bulgaria c1 ръчна-количка.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheelbarrow-from-Bulgaria_c1_%D1%80%D1%8A%D1%87%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B8%D1%87%D0%BA%D0%B0.jpg",
+    "author": "Ve4ernik",
+    "license": "CC0"
+  },
+  "plate-compactor": {
+    "title": "File:Asphalt pavement plate compactor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Asphalt_pavement_plate_compactor.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0"
+  },
+  "ring-light": {
+    "title": "File:Sigma EM-140DG 2007.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigma_EM-140DG_2007.jpg",
+    "author": "Musamies",
+    "license": "Public domain"
+  },
+  "action-camera": {
+    "title": "File:Drift Ghost XL Pro Action Camera.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Drift_Ghost_XL_Pro_Action_Camera.jpg",
+    "author": "MRSexton",
+    "license": "CC0"
+  },
+  "film-camera": {
+    "title": "File:Calypso camera.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Calypso_camera.JPG",
+    "author": "Jan von Erpecom",
+    "license": "Public domain"
+  },
+  "powered-mixer": {
+    "title": "File:Mixing console.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mixing_console.jpg",
+    "author": "Rodrigo César",
+    "license": "Public domain"
+  },
+  "condenser-mic": {
+    "title": "File:Blue condenser microphone (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_condenser_microphone_(Unsplash).jpg",
+    "author": "Kelly Sikkema kelsikkema",
+    "license": "CC0"
+  },
+  "studio-headphones": {
+    "title": "File:Headphones on wood in black and white (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Headphones_on_wood_in_black_and_white_(Unsplash).jpg",
+    "author": "Corey Blaz blazphoto",
+    "license": "CC0"
+  },
+  "dj-controller": {
+    "title": "File:EZToller5 EZ2DJ controller (2).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:EZToller5_EZ2DJ_controller_(2).jpg",
+    "author": "Nikoletic126",
+    "license": "CC0"
+  },
+  "field-recorder": {
+    "title": "File:Nakamichi 550 portable cassette deck (1974).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nakamichi_550_portable_cassette_deck_(1974).jpg",
+    "author": "File:20210902 Nakamichi 550 1.jpg: Alex Noble derivative work: Pittigrilli",
+    "license": "CC0"
+  },
+  "subwoofer": {
+    "title": "File:Bravox E2k.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bravox_E2k.jpg",
+    "author": "Matias.Reccius at English Wikipedia",
+    "license": "Public domain"
+  },
+  "keyboard": {
+    "title": "File:Korg digital piano.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Korg_digital_piano.jpg",
+    "author": "Bobbyshabangu",
+    "license": "CC0"
+  },
+  "guitar-amp": {
+    "title": "File:1953 Fender Champ model 5C1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1953_Fender_Champ_model_5C1.jpg",
+    "author": "BrotherAbel at English Wikipedia",
+    "license": "Public domain"
+  },
+  "in-ear-monitors": {
+    "title": "File:In-ear monitors.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:In-ear_monitors.jpg",
+    "author": "Lugiadoom at English Wikipedia",
+    "license": "Public domain"
+  },
+  "bluetooth-speaker": {
+    "title": "File:Audio-blur-close-up-1034653.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Audio-blur-close-up-1034653.jpg",
+    "author": "Tom Swinnen",
+    "license": "CC0"
+  },
+  "electric-guitar": {
+    "title": "File:E-guitar-body.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:E-guitar-body.jpg",
+    "author": "Paolo Carboni (aka Biopresto)",
+    "license": "Public domain"
+  },
+  "tent-2p": {
+    "title": "File:Camping tent on tarp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Camping_tent_on_tarp.jpg",
+    "author": "Eden Aviv",
+    "license": "CC0"
+  },
+  "sleeping-bag": {
+    "title": "File:Compactsleepingbag - sleeping bag without background.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Compactsleepingbag_-_sleeping_bag_without_background.png",
+    "author": "Compactsleepingbag.jpg: User:James086 derivative work: Itai (talk)",
+    "license": "Public domain"
+  },
+  "camping-chairs": {
+    "title": "File:Camping-Chair 001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Camping-Chair_001.jpg",
+    "author": "Ocdp",
+    "license": "CC0"
+  },
+  "angle-grinder": {
+    "title": "File:Ridgid R1000 unloaded.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ridgid_R1000_unloaded.jpg",
+    "author": "National Institute for Occupational Safety and Health",
+    "license": "Public domain"
+  },
+  "pallet-truck": {
+    "title": "File:Palleløfter og fustager.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Pallel%C3%B8fter_og_fustager.JPG",
+    "author": "unknown",
+    "license": "Public domain"
+  },
+  "softbox-kit": {
+    "title": "File:2018-Pulitzer-Prizes-photo-studio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-Pulitzer-Prizes-photo-studio.jpg",
+    "author": "Fuzheado",
+    "license": "CC0"
+  },
+  "lavalier-mics": {
+    "title": "File:Technology-g9f60c2df6 1920.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Technology-g9f60c2df6_1920.jpg",
+    "author": "Florian-Media",
+    "license": "CC0"
+  },
+  "camping-stove": {
+    "title": "File:Portable gas stove and frying pan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portable_gas_stove_and_frying_pan.jpg",
+    "author": "Itai",
+    "license": "Public domain"
+  },
+  "hammer-drill": {
+    "title": "File:DeWalt DW505 unloaded.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DeWalt_DW505_unloaded.jpg",
+    "author": "National Institute for Occupational Safety and Health",
+    "license": "Public domain"
+  },
+  "wood-router": {
+    "title": "File:Modern plunge router.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Modern_plunge_router.jpg",
+    "author": "AussieLegend",
+    "license": "Public domain"
+  },
+  "heat-gun": {
+    "title": "File:Kunststoffziehschweissen Schweissschuh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kunststoffziehschweissen_Schweissschuh.jpg",
+    "author": "Markus Bärlocher",
+    "license": "CC0"
+  },
+  "petrol-generator": {
+    "title": "File:Engine-generator (medium size, on wheels).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Engine-generator_(medium_size,_on_wheels).jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0"
+  },
+  "wide-lens": {
+    "title": "File:Sigma 14-24mm f-2.8 DG HSM Art lens (EF mount).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigma_14-24mm_f-2.8_DG_HSM_Art_lens_(EF_mount).jpg",
+    "author": "D. Benjamin Miller",
+    "license": "CC0"
+  },
+  "camcorder": {
+    "title": "File:Vidster.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vidster.jpg",
+    "author": "RET80 at English Wikipedia",
+    "license": "Public domain"
+  },
+  "pa-system": {
+    "title": "File:Lautsprecher - loudspeaker (24309865076).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lautsprecher_-_loudspeaker_(24309865076).jpg",
+    "author": "popkantor_tv",
+    "license": "CC0"
+  },
+  "dynamic-mic": {
+    "title": "File:SennheiserMD46 HandHeld Cardiod.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:SennheiserMD46_HandHeld_Cardiod.JPG",
+    "author": "Jana C.",
+    "license": "Public domain"
+  },
+  "tent-4p": {
+    "title": "File:August 2009, Tent in Daisetsuzan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:August_2009,_Tent_in_Daisetsuzan.jpg",
+    "author": "Syced",
+    "license": "CC0"
+  },
+  "headlamp": {
+    "title": "File:Petzl Tikka.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Petzl_Tikka.jpeg",
+    "author": "jd",
+    "license": "Public domain"
+  },
+  "hammock": {
+    "title": "File:An indoor hammock (32161616670).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:An_indoor_hammock_(32161616670).jpg",
+    "author": "freestocks.org from Olsztyn, Poland",
+    "license": "CC0"
+  },
+  "paint-sprayer": {
+    "title": "File:USMC-100818-M-4913M-001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:USMC-100818-M-4913M-001.jpg",
+    "author": "Cpl. Salvador Moreno",
+    "license": "Public domain"
+  },
+  "scaffold-tower": {
+    "title": "File:Back with scaffolding, 1232 Druid Hill Avenue (32483635746).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Back_with_scaffolding,_1232_Druid_Hill_Avenue_(32483635746).jpg",
+    "author": "Baltimore Heritage",
+    "license": "CC0"
+  },
+  "telephoto-lens": {
+    "title": "File:Canon EOS Rebel T5 with 75-300 mm lens (2).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_Rebel_T5_with_75-300_mm_lens_(2).jpg",
+    "author": "Jason Zhang",
+    "license": "CC0"
+  },
+  "wireless-mics": {
+    "title": "File:Радиомикрофон.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%84%D0%BE%D0%BD.jpg",
+    "author": "Monoklon at Russian Wikipedia",
+    "license": "CC0"
+  },
+  "life-jackets": {
+    "title": "File:Rettungsweste Spiekeroog I.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rettungsweste_Spiekeroog_I.jpg",
+    "author": "Leineabstiegsschleuse",
+    "license": "Public domain"
+  },
+  "canopy-tent": {
+    "title": "File:High peak frame tent.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:High_peak_frame_tent.JPG",
+    "author": "Don Williams",
+    "license": "Public domain"
+  },
+  "air-compressor": {
+    "title": "File:03629jfIntramuros Manila Landmarksfvf 30.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:03629jfIntramuros_Manila_Landmarksfvf_30.jpg",
+    "author": "Judgefloro",
+    "license": "CC0"
+  },
+  "demolition-hammer": {
+    "title": "File:AbbruchhammerSAH1500-HK.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:AbbruchhammerSAH1500-HK.jpg",
+    "author": "sarang",
+    "license": "Public domain"
+  },
+  "diesel-generator": {
+    "title": "File:Moscow, Nagatino i-land, generators, Mar 2026 02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow,_Nagatino_i-land,_generators,_Mar_2026_02.jpg",
+    "author": "Retired electrician",
+    "license": "CC0"
+  },
+  "circular-saw": {
+    "title": "File:USMC-02963.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:USMC-02963.jpg",
+    "author": "unknown",
+    "license": "Public domain"
+  },
+  "climbing-rope": {
+    "title": "File:Climbing rope Lanex Altea 10,5mm - piece.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Climbing_rope_Lanex_Altea_10,5mm_-_piece.jpg",
+    "author": "Malis",
+    "license": "Public domain"
+  },
+  "light-meter": {
+    "title": "File:Anca Luchit 2017-05-22 (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Anca_Luchit_2017-05-22_(Unsplash).jpg",
+    "author": "Anca Luchit luchitanca",
+    "license": "CC0"
+  },
+  "speedlight": {
+    "title": "File:Jinbei Hi-500Pro on-camera flash 20260628151001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jinbei_Hi-500Pro_on-camera_flash_20260628151001.jpg",
+    "author": "TurnOnTheNight",
+    "license": "CC0"
+  },
+  "turntable": {
+    "title": "File:Frequencies lost in the fire (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Frequencies_lost_in_the_fire_(Unsplash).jpg",
+    "author": "Giovanni Randisi phosleep",
+    "license": "CC0"
+  },
+  "trekking-backpack": {
+    "title": "File:Herschel backpack by rocks (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Herschel_backpack_by_rocks_(Unsplash).jpg",
+    "author": "Mayra Carreno mayracarreno",
+    "license": "CC0"
+  },
+  "folding-table": {
+    "title": "File:Table and chairs in Cologne (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Table_and_chairs_in_Cologne_(Unsplash).jpg",
+    "author": "Daniel von Appen daniel_von_appen",
+    "license": "CC0"
+  },
+  "kayak": {
+    "title": "File:White kayak on a river (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:White_kayak_on_a_river_(Unsplash).jpg",
+    "author": "Laura Lefurgey-Smith lauralefurgeysmith",
+    "license": "CC0"
+  },
+  "bolt-cutter": {
+    "title": "File:Bolt Cutter Bolzenschneider.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bolt_Cutter_Bolzenschneider.jpg",
+    "author": "Bluemel1",
+    "license": "CC0"
+  },
+  "sack-truck": {
+    "title": "File:Joss Paper on Hand Truck with Offering Item Boxes 20160814.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Joss_Paper_on_Hand_Truck_with_Offering_Item_Boxes_20160814.jpg",
+    "author": "玄史生",
+    "license": "CC0"
+  },
+  "backdrop-stand": {
+    "title": "File:Photographic studio (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Photographic_studio_(Unsplash).jpg",
+    "author": "Alexander Dummer 4dgraphic",
+    "license": "CC0"
+  },
+  "hard-hats": {
+    "title": "File:Hard hat 20111111.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hard_hat_20111111.jpg",
+    "author": "Batholith (talk)",
+    "license": "Public domain"
+  },
+  "pipe-wrench": {
+    "title": "File:Tools in order (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tools_in_order_(Unsplash).jpg",
+    "author": "Mikael Kristenson mikael_k",
+    "license": "CC0"
+  },
+  "instant-camera": {
+    "title": "File:Vintage polaroid camera (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vintage_polaroid_camera_(Unsplash).jpg",
+    "author": "Austin Prock prock",
+    "license": "CC0"
+  },
+  "macro-lens": {
+    "title": "File:Mountain lake in camera lens (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_lake_in_camera_lens_(Unsplash).jpg",
+    "author": "Paul Skorupskas pawelskor",
+    "license": "CC0"
+  },
+  "compact-camera": {
+    "title": "File:Point and Shoot Camera 6100.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Point_and_Shoot_Camera_6100.jpg",
+    "author": "Td hydzu",
+    "license": "CC0"
+  },
+  "studio-strobe": {
+    "title": "File:Photo light studio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Photo_light_studio.jpg",
+    "author": "Nofegi",
+    "license": "CC0"
+  },
+  "studio-monitors": {
+    "title": "File:Recording studio console for DAW work (2016-03-23 15.01.29 by DayronV @pixabay 1290087).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Recording_studio_console_for_DAW_work_(2016-03-23_15.01.29_by_DayronV_@pixabay_1290087).jpg",
+    "author": "Dayron Villaverde from Miami, USA",
+    "license": "CC0"
+  },
+  "drum-kit": {
+    "title": "File:Drum-kit 2015.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Drum-kit_2015.jpg",
+    "author": "Gabriel Barletta gabebarletta",
+    "license": "CC0"
+  },
+  "synthesizer": {
+    "title": "File:Franck-v-665787-unsplash (44874625171).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Franck-v-665787-unsplash_(44874625171).jpg",
+    "author": "franck injapan from Tokyo, Japan",
+    "license": "CC0"
+  },
+  "fishing-rod": {
+    "title": "File:CañaDePescaPlayaTardeMediterraneo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1aDePescaPlayaTardeMediterraneo.jpg",
+    "author": "No machine-readable author provided. Atarom assumed (based on copyright claims).",
+    "license": "Public domain"
+  },
+  "lawn-mower": {
+    "title": "File:Tondeuse.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Tondeuse.png",
+    "author": "No machine-readable author provided. Flo888~commonswiki assumed (based on copyright claims).",
+    "license": "Public domain"
+  },
+  "soldering-station": {
+    "title": "File:SH72 soldering iron in shipping box.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SH72_soldering_iron_in_shipping_box.jpg",
+    "author": "Retired electrician",
+    "license": "CC0"
+  },
+  "shovel-set": {
+    "title": "File:Грнчарски занает -лопата.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%BD%D1%87%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B7%D0%B0%D0%BD%D0%B0%D0%B5%D1%82_-%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%B0.jpg",
+    "author": "Lili Arsova",
+    "license": "CC0"
+  },
+  "spirit-level": {
+    "title": "File:DetalleNivelDeBurbuja.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DetalleNivelDeBurbuja.jpg",
+    "author": "aTarom",
+    "license": "Public domain"
+  },
+  "tape-measure": {
+    "title": "File:Lufkin Universal 50 ft tape measure.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lufkin_Universal_50_ft_tape_measure.jpg",
+    "author": "Junkyardsparkle",
+    "license": "CC0"
+  },
+  "tool-set": {
+    "title": "File:Hand-tool set with bits and accessories arranged on a white surface..jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand-tool_set_with_bits_and_accessories_arranged_on_a_white_surface..jpg",
+    "author": "Wilfredor",
+    "license": "CC0"
+  },
+  "pickaxe": {
+    "title": "File:Pickaxe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pickaxe.jpg",
+    "author": "Hyena~commonswiki",
+    "license": "Public domain"
+  }
+}
