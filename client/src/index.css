@@ -1,0 +1,203 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens: the "Alpine" palette (Pine #203B30, Forest #315C47, Sage #A6C7AC, Mist #DCE7DA).
+   Values are "R G B" so Tailwind opacity modifiers work (see tailwind.config.js). The active
+   theme is set on <html data-theme="light|dark"> by public/theme-init.js before the page
+   renders, and kept in sync by ThemeContext. Both themes are designed separately; contrast is
+   checked for text (>= 4.5:1) and form-field outlines (>= 3:1). */
+:root {
+  color-scheme: light;
+  --bg: 243 245 240;             /* #F3F5F0 */
+  --surface: 255 255 255;        /* #FFFFFF: cards, panels, inputs */
+  --surface-raised: 232 236 229; /* #E8ECE5: secondary surface, hover rows, skeletons */
+  --text: 37 45 40;              /* #252D28: 13.0:1 on bg */
+  /* Secondary text. The brief's #6C756E is 4.3:1 on the background (below WCAG AA), so it is
+     darkened slightly to #5F6862: 5.3:1 on bg, 4.8:1 on the secondary surface. */
+  --muted: 95 104 98;
+  --border: 217 222 214;         /* subtle neutral grey for dividers and cards */
+  --control-border: 133 142 135; /* form fields: 3.4:1 on surface */
+  --accent: 49 92 71;            /* Forest: links, focus, accent text (7.0:1 on bg) */
+  --accent-strong: 32 59 48;     /* Pine */
+  --accent-tint: 220 231 218;    /* Mist: selected and active backgrounds */
+  --primary: 49 92 71;           /* Forest buttons */
+  --primary-hover: 32 59 48;     /* Pine */
+  --on-primary: 255 255 255;     /* white on Forest: 7.6:1 */
+  --warn: 138 90 0;
+  --warn-bg: 251 243 224;
+  --danger: 163 39 27;
+  --danger-bg: 251 237 235;
+  --danger-solid: 163 39 27;     /* white text: 6.6:1 */
+  --warn-solid: 138 90 0;
+  --shadow-soft: 0 1px 2px rgb(32 59 48 / 0.06), 0 1px 1px rgb(32 59 48 / 0.04);
+  --shadow-raised: 0 4px 16px -4px rgb(32 59 48 / 0.12), 0 1px 3px rgb(32 59 48 / 0.06);
+  --shadow-overlay: 0 24px 48px -12px rgb(32 59 48 / 0.22), 0 2px 6px rgb(32 59 48 / 0.06);
+  /* Frosted glass: translucent surface plus blur; a solid surface where blur is unsupported. */
+  --glass: 255 255 255;
+  --glass-alpha: 0.72;
+  --glass-border: 255 255 255;
+  --glass-border-alpha: 0.6;
+  --map-tiles-filter: none;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: 23 31 27;                /* #171F1B */
+  --surface: 34 45 38;           /* #222D26 */
+  --surface-raised: 38 51 43;    /* #26332B */
+  --text: 234 240 233;           /* #EAF0E9: 14.6:1 on bg */
+  --muted: 166 179 169;          /* #A6B3A9: 8.0:1 on bg, 6.6:1 on surface */
+  --border: 55 69 61;            /* subtle dark grey */
+  --control-border: 111 125 115; /* form fields: 3.3:1 on surface */
+  --accent: 166 199 172;         /* Sage: links and accent text (9.6:1 on bg) */
+  --accent-strong: 194 220 198;
+  --accent-tint: 44 63 51;       /* selected and active backgrounds */
+  --primary: 166 199 172;        /* Sage buttons */
+  --primary-hover: 185 213 190;
+  --on-primary: 32 59 48;        /* Pine on Sage: 6.6:1 */
+  --warn: 236 184 96;
+  --warn-bg: 52 43 22;
+  --danger: 244 141 128;
+  --danger-bg: 58 32 30;
+  --danger-solid: 176 50 38;     /* white text: 5.9:1 */
+  --warn-solid: 128 84 0;
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-raised: 0 6px 18px -6px rgb(0 0 0 / 0.5), 0 1px 3px rgb(0 0 0 / 0.3);
+  --shadow-overlay: 0 24px 56px -12px rgb(0 0 0 / 0.6), 0 2px 8px rgb(0 0 0 / 0.35);
+  --glass: 34 45 38;
+  --glass-alpha: 0.7;
+  --glass-border: 255 255 255;
+  --glass-border-alpha: 0.08;
+  /* Dims the light map tiles so the map does not glare; roads and labels stay readable. */
+  --map-tiles-filter: brightness(0.78) contrast(1.08) saturate(0.85);
+}
+
+@layer base {
+  html {
+    @apply bg-paper text-ink antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply min-h-screen font-sans;
+  }
+
+  /* Visible keyboard focus everywhere; mouse clicks don't show the ring. */
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-forest;
+  }
+
+  /* Form controls follow the theme (native date pickers use color-scheme). */
+  input, select, textarea {
+    @apply bg-surface text-ink;
+  }
+  ::placeholder {
+    @apply text-sage opacity-80;
+  }
+
+  /* Inter is loaded from Google Fonts; tabular figures for prices and counts where asked. */
+  body {
+    font-feature-settings: 'cv11', 'ss01';
+  }
+}
+
+/* Browser autofill paints fields its own blue; keep them in the theme's colours instead.
+   (The long transition delays the browser's background so the inset shadow shows.) */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: rgb(var(--text));
+  caret-color: rgb(var(--text));
+  box-shadow: 0 0 0 1000px rgb(var(--accent-tint)) inset;
+  transition: background-color 600000s 0s;
+}
+
+/* Respect reduced motion: no transitions, animations or smooth scrolling. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer components {
+  /* Frosted glass for the login panel, navigation bars, menus, dialogs and small floating
+     controls. Content surfaces (cards, forms, tables) stay solid for readability. */
+  .glass {
+    background-color: rgb(var(--surface));
+    border-color: rgb(var(--glass-border) / var(--glass-border-alpha));
+  }
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .glass {
+      background-color: rgb(var(--glass) / var(--glass-alpha));
+      -webkit-backdrop-filter: saturate(160%) blur(18px);
+      backdrop-filter: saturate(160%) blur(18px);
+    }
+  }
+}
+
+/* Map markers (Leaflet divIcons) in the EquipShare palette. */
+@layer components {
+  .es-pin {
+    @apply flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-forest text-xs font-semibold text-on-primary shadow;
+  }
+  .es-pin-muted {
+    @apply bg-sage;
+  }
+  .es-pin-active {
+    @apply ring-2 ring-forest ring-offset-2 ring-offset-paper;
+  }
+  .es-origin {
+    @apply block h-4 w-4 rounded-full border-[3px] border-white bg-ink shadow;
+  }
+  /* Search radius and approximate-area circles (SVG paths take colours from CSS here). */
+  .es-area {
+    stroke: rgb(var(--accent));
+    fill: rgb(var(--accent));
+  }
+}
+
+/* Form fields need a 3:1 outline (WCAG 1.4.11); decorative dividers keep the softer border.
+   Unlayered and more specific, so it wins over the border-line utility used on fields. */
+input.border-line, select.border-line, textarea.border-line {
+  border-color: rgb(var(--control-border));
+}
+
+/* Overrides for Leaflet's own classes. Kept outside @layer: Tailwind drops layered rules whose
+   class names never appear in our source, and these only appear in Leaflet's code. */
+.leaflet-container {
+  @apply bg-surface-raised font-sans;
+}
+.leaflet-tile-pane {
+  filter: var(--map-tiles-filter);
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  @apply bg-surface text-ink;
+}
+.leaflet-popup-content {
+  @apply m-3 text-sm;
+}
+/* Leaflet gives popup paragraphs large default margins. */
+.leaflet-popup-content p {
+  @apply my-0;
+}
+.leaflet-container a.leaflet-popup-close-button {
+  @apply text-sage;
+}
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  @apply border-line bg-surface text-ink;
+}
+.leaflet-container .leaflet-control-attribution {
+  @apply bg-surface/90 text-sage;
+}
+.leaflet-container .leaflet-control-attribution a {
+  @apply text-forest;
+}
+.leaflet-marker-icon:focus-visible {
+  @apply rounded-full outline outline-2 outline-offset-2 outline-ink;
+}

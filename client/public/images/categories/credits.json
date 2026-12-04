@@ -1,0 +1,38 @@
+{
+  "all": {
+    "title": "File:Hand-tool set with bits and accessories arranged on a white surface..jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand-tool_set_with_bits_and_accessories_arranged_on_a_white_surface..jpg",
+    "author": "Wilfredor",
+    "license": "CC0"
+  },
+  "power-tools": {
+    "title": "File:USMC-02963.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:USMC-02963.jpg",
+    "author": "unknown",
+    "license": "Public domain"
+  },
+  "construction-equipment": {
+    "title": "File:Back with scaffolding, 1232 Druid Hill Avenue (32483635746).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Back_with_scaffolding,_1232_Druid_Hill_Avenue_(32483635746).jpg",
+    "author": "Baltimore Heritage",
+    "license": "CC0"
+  },
+  "photography-gear": {
+    "title": "File:Mountain lake in camera lens (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_lake_in_camera_lens_(Unsplash).jpg",
+    "author": "Paul Skorupskas pawelskor",
+    "license": "CC0"
+  },
+  "audio-equipment": {
+    "title": "File:Blue condenser microphone (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_condenser_microphone_(Unsplash).jpg",
+    "author": "Kelly Sikkema kelsikkema",
+    "license": "CC0"
+  },
+  "outdoor-equipment": {
+    "title": "File:White kayak on a river (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:White_kayak_on_a_river_(Unsplash).jpg",
+    "author": "Laura Lefurgey-Smith lauralefurgeysmith",
+    "license": "CC0"
+  }
+}
