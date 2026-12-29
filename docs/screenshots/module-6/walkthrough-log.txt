@@ -1,0 +1,34 @@
+booking ES-RSUWNPY (id 1159) requested and approved through the API
+agreed period moved so the pickup window is open (simulated passage of time)
+PICKUP
+  screenshot 01-renter-booking-before-pickup.png
+  screenshot 02-renter-pickup-qr.png
+  renter opened a pickup code, valid until 2026-10-26T14:31:05.939Z
+  screenshot 03-owner-scanner-permission-explainer.png
+  screenshot 04-owner-scanned-preview.png
+  screenshot 05-owner-pickup-recorded.png
+  screenshot 06-renter-sees-pickup-confirmed.png
+  screenshot 07-owner-booking-active.png
+RETURN
+  screenshot 08-renter-return-qr.png
+  screenshot 09-owner-return-recorded.png
+REJECTIONS
+  screenshot 10-owner-duplicate-scan-rejected.png
+  screenshot 11-owner-wrong-manual-code.png
+SETTLEMENT
+  fee paid, deposit held then returned (simulated records) -> booking status completed
+  screenshot 12-owner-booking-completed-desktop.png
+CAMERA PERMISSION DENIED
+  screenshot 13-camera-permission-denied.png
+DATABASE RECORDS
+  handover_events #68 pickup verified_at=2026-10-26T14:21:08.898Z scheduled_at=2026-10-26T14:11:03.000Z method=qr_scan presented_by=683 verified_by=682
+  handover_events #69 return verified_at=2026-10-26T14:21:14.059Z scheduled_at=2026-10-28T14:11:03.000Z method=qr_scan presented_by=683 verified_by=682
+  handover_tokens #133 pickup sha256=1a960e781e25… expires=2026-10-26T14:31:05.939Z used=2026-10-26T14:21:08.898Z revoked=-
+  handover_tokens #134 return sha256=332275f98aa4… expires=2026-10-26T14:31:11.730Z used=2026-10-26T14:21:14.059Z revoked=-
+  handover_rejections HANDOVER_ALREADY_RECORDED via qr_scan at 2026-10-26T14:21:15.313Z
+  handover_rejections HANDOVER_CODE_INVALID via manual_code at 2026-10-26T14:21:16.598Z
+  history null     -> pending   at 2026-10-26T14:21:02.494Z by 683
+  history pending  -> approved  at 2026-10-26T14:21:02.503Z by 682 "See you at the gate."
+  history approved -> active    at 2026-10-26T14:21:08.898Z by 682 "Pickup verified in person (QR code scanned)."
+  history active   -> returned  at 2026-10-26T14:21:14.059Z by 682 "Return verified in person (QR code scanned)."
+  history returned -> completed at 2026-10-26T14:21:17.486Z by system "Return verified and payment records settled."

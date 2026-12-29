@@ -1,0 +1,50 @@
+booking ES-D4F4Z2V (id 1692) requested and approved; period moved so pickup is open (simulated clock)
+BEFORE PICKUP (owner, in the browser)
+  screenshot 01-owner-booking-condition-missing.png
+  screenshot 02-form-validation-errors.png
+  screenshot 03-server-rejects-invalid-file-with-retry.png
+  screenshot 04-form-with-photo-previews.png
+  screenshot 05-upload-progress.png
+  screenshot 06-owner-before-pickup-recorded.png
+BEFORE PICKUP (renter: QR screen prompt, then report through the API)
+  screenshot 07-renter-qr-with-missing-condition-prompt.png
+  renter pickup report #72 at 2026-10-26T16:55:53.319Z
+PICKUP BY QR
+  screenshot 08-owner-scan-preview-shows-own-report.png
+RETURN
+  renter return report #73 at 2026-10-26T16:55:55.586Z (item still out)
+  screenshot 09-owner-return-recorded-prompts-for-report.png
+  screenshot 10-owner-report-with-correction.png
+SIDE BY SIDE AND HISTORY
+  screenshot 11-booking-side-by-side-desktop.png
+  screenshot 12-renter-booking-mobile.png
+ACCESS CHECKS
+  owner GET photo -> 200 image/jpeg cache-control="private, no-store"
+    recorded sha256 ec7d1dbde9194ec8…, downloaded bytes hash ec7d1dbde9194ec8… -> match
+  unrelated renter GET photo -> 404 BOOKING_NOT_FOUND
+  signed-out GET photo -> 401
+  unrelated renter GET reports -> 404
+DATABASE RECORDS
+  condition_reports #71 pickup by owner  grade=good     status_then=approved at 2026-10-26T16:55:37.590Z photos=2
+  condition_reports #72 pickup by renter grade=good     status_then=approved at 2026-10-26T16:55:53.319Z photos=1
+  condition_reports #73 return by renter grade=good     status_then=active   at 2026-10-26T16:55:55.586Z photos=1
+  condition_reports #74 return by owner  grade=damaged  status_then=returned at 2026-10-26T16:55:58.987Z photos=2
+  condition_report_amendments #13 on report #74 at 2026-10-26T16:55:59.821Z
+  condition_report_photos #93 report=71 amendment=- image/jpeg 1200x900 35832 B sha256=4c292d3f998b3d17…
+  condition_report_photos #94 report=71 amendment=- image/jpeg 1200x900 38956 B sha256=90c90956d4dabdc4…
+  condition_report_photos #95 report=72 amendment=- image/png 1200x900 47876 B sha256=0c2463903100141b…
+  condition_report_photos #96 report=73 amendment=- image/png 1200x900 47876 B sha256=0c2463903100141b…
+  condition_report_photos #97 report=74 amendment=- image/jpeg 1200x900 40034 B sha256=ec7d1dbde9194ec8…
+  condition_report_photos #98 report=74 amendment=13 image/jpeg 1200x900 36887 B sha256=caf610d0c31ba969…
+  handover_events pickup verified_at=2026-10-26T16:55:55.265Z
+  handover_events return verified_at=2026-10-26T16:55:56.867Z
+BOOKING HISTORY (as the renter sees it through the API)
+  2026-10-26T16:55:25.054Z  status              pending  by renter 
+  2026-10-26T16:55:25.070Z  status              approved by owner  See you at the gate.
+  2026-10-26T16:55:37.590Z  condition_report    pickup   by owner  Condition before pickup recorded: good, 2 photos.
+  2026-10-26T16:55:53.319Z  condition_report    pickup   by renter Condition before pickup recorded: good, 1 photo.
+  2026-10-26T16:55:55.265Z  status              active   by owner  Pickup verified in person (QR code scanned).
+  2026-10-26T16:55:55.586Z  condition_report    return   by renter Condition after return recorded: good, 1 photo.
+  2026-10-26T16:55:56.867Z  status              returned by owner  Return verified in person (QR code scanned).
+  2026-10-26T16:55:58.987Z  condition_report    return   by owner  Condition after return recorded: damaged, 1 photo.
+  2026-10-26T16:55:59.821Z  condition_amendment return   by owner  Correction added to the after return report, 1 photo. The original is unchanged.

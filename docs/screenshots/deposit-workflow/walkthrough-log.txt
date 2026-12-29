@@ -1,0 +1,31 @@
+booking ES-6LDDLNZ (id 4965) requested
+BEFORE CONFIRMATION: fee and deposit shown separately
+  screenshot 01-pending-booking-fee-and-deposit-separate.png
+approved (simulated clock), fee paid and deposit held (simulated records), QR pickup and return verified
+RETURNED, NOT INSPECTED: deposit cannot be released
+  screenshot 02-returned-but-not-inspected.png
+OWNER INSPECTION GRADED DAMAGED -> deposit under review automatically
+  screenshot 03-owner-proposes-deduction.png
+RENTER ACCEPTS THE EXACT AMOUNT
+  screenshot 04-renter-accept-dialog.png
+REFUND: simulated failure, retry, success
+  screenshot 05-release-dialog-simulated.png
+  screenshot 06-simulated-refund-failure.png
+  screenshot 07-refund-failed-can-retry.png
+  screenshot 08-refund-succeeded-partly-kept.png
+  screenshot 09-renter-final-view.png
+DATABASE RECORDS
+  payment_records #6098 deposit 2000.00: status=partially_retained retained=600.00 mode=simulated renter=awaiting
+  deposit_claims #1 damage from condition report #407: agreed (renter_accepted) proposed=600.00 deduction=600.00 opened 2026-10-27T12:53:36.243Z resolved 2026-10-27T12:53:40.773Z
+  deposit_refunds #1 1400.00 (kept 600.00) simulated failed ref=- reason=Simulated provider: the renter's wallet account is closed. started 2026-10-27T12:53:42.964Z done 2026-10-27T12:53:44.539Z
+  deposit_refunds #2 1400.00 (kept 600.00) simulated succeeded ref=SIM-88091559 reason=- started 2026-10-27T12:53:45.877Z done 2026-10-27T12:53:46.836Z
+  payment_events 2026-10-27T12:53:17.181Z created            null           -> pending            amount=2000.00 kept=- mode=- by system
+  payment_events 2026-10-27T12:53:17.228Z mark_held          pending        -> held               amount=2000.00 kept=- mode=simulated by owner
+  payment_events 2026-10-27T12:53:36.244Z claim_opened       held           -> under_review       amount=- kept=- mode=- by owner
+  payment_events 2026-10-27T12:53:38.330Z propose_deduction  under_review   -> under_review       amount=- kept=600.00 mode=- by owner
+  payment_events 2026-10-27T12:53:40.773Z accept_deduction   under_review   -> held               amount=- kept=600.00 mode=- by renter
+  payment_events 2026-10-27T12:53:42.965Z release_deposit    held           -> refund_pending     amount=1400.00 kept=600.00 mode=simulated by owner
+  payment_events 2026-10-27T12:53:44.539Z refund_failed      refund_pending -> refund_failed      amount=1400.00 kept=- mode=simulated by owner
+  payment_events 2026-10-27T12:53:45.877Z release_deposit    refund_failed  -> refund_pending     amount=1400.00 kept=600.00 mode=simulated by owner
+  payment_events 2026-10-27T12:53:46.836Z refund_succeeded   refund_pending -> partially_retained amount=1400.00 kept=600.00 mode=simulated by owner
+BOOKING status after the refund: completed

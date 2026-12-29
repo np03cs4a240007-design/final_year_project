@@ -1,0 +1,40 @@
+fixtures: near-drill=#5581, camera=#5582, mid-drill=#5583, far-drill=#5584, nopoint-drill=#5585, inactive-drill=#5586, suspended-owner-drill=#5587
+PASS [1 run] API health reports the database and all migrations applied -- migrations applied: 21
+PASS [1 run] Vite frontend serves the app shell
+PASS [2 tiles] map view loads tiles from the configured provider (tile.openstreetmap.org) -- 12 tiles loaded, 12 tile responses all HTTP 200, attribution "Leaflet | © OpenStreetMap contributors"
+PASS [3 data] markers on the map equal the listings in the database (grouped by approximate point) -- 12 markers = 12 database groups
+PASS [3 data] hidden listings (no point, inactive, suspended owner) have no marker
+PASS [3 data] the map follows database changes: a moved point and a deactivated listing -- moved listing re-grouped, deactivated listing removed
+PASS [3 data] no listing data is hard-coded in the frontend source -- 100 source files scanned
+PASS [4 location] permission DENIED: explained, nothing searched, alternatives offered -- URL unchanged (?view=map)
+PASS [4 location] position UNAVAILABLE: explained, nothing searched
+PASS [4 location] permission GRANTED: the emulated position becomes the search point (rounded to 3 decimals) -- URL lat=27.505 lng=83.455 radiusKm=10
+PASS [4 location] outside Nepal: refused with an explanation
+PASS [5 distance] radius 2 km: exactly the listings whose approximate point is within it, nearest first, correct distances -- near-drill 1.1 km (independent 1.11)
+PASS [5 distance] radius 5 km: exactly the listings whose approximate point is within it, nearest first, correct distances -- near-drill 1.1 km (independent 1.11), camera 4.6 km (independent 4.56)
+PASS [5 distance] radius 10 km: exactly the listings whose approximate point is within it, nearest first, correct distances -- near-drill 1.1 km (independent 1.11), camera 4.6 km (independent 4.56), mid-drill 6.8 km (independent 6.82)
+PASS [5 distance] radius 25 km: exactly the listings whose approximate point is within it, nearest first, correct distances -- near-drill 1.1 km (independent 1.11), camera 4.6 km (independent 4.56), mid-drill 6.8 km (independent 6.82), far-drill 21.1 km (independent 21.15)
+PASS [5 distance] radius 50 km: exactly the listings whose approximate point is within it, nearest first, correct distances -- near-drill 1.1 km (independent 1.11), camera 4.6 km (independent 4.56), mid-drill 6.8 km (independent 6.82), far-drill 21.1 km (independent 21.15)
+PASS [5 distance] approximate points are within 0.8 km of the exact points -- offsets 0.60, 0.66, 0.22, 0.30 km
+PASS [5 distance] the UI shows the same distances and changes results when the radius changes -- 5 km: 2 shown; 50 km adds far-drill
+PASS [6 filters] category filter (photography gear) via API and UI map -- one marker: camera
+PASS [6 filters] price filter (Rs. 450–1000 per day) via the UI form -- mid-drill (900) and far-drill (600) only
+PASS [6 filters] availability filter: blocked and booked listings excluded with "available only", flagged otherwise -- without filter: {"camera":"available","far-drill":"available","near-drill":"unavailable","mid-drill":"unavailable"}; with available=true: camera,far-drill
+PASS [6 filters] availability filter without dates is refused by the server
+PASS [7 marker] clicking a marker opens a preview of that listing, and its link opens the correct details page -- popup: No photo yet /  / vmmvr1ctjp far-drill (temporary verification listing); opened /equipment/5584
+PASS [7 marker] markers are keyboard reachable (focusable with an accessible name) -- 4 markers, tabindex 0, role button
+PASS [8 booking] renter goes from the map to a booking request; price and status come from the server -- booking #4976: pending, Rs. 1200.00 + 1000.00 deposit (server-calculated)
+PASS [8 booking] a second renter cannot book overlapping dates: UI shows unavailable, API refuses -- UI: not available; API: 409 BOOKING_CONFLICT
+PASS [8 booking] after approval, overlap is still refused; an adjacent period is accepted -- overlap 409 BOOKING_CONFLICT; adjacent 201
+PASS [8 booking] owner-blocked dates, an inactive listing, own listing and a client-sent price are all refused -- blocked 409 BOOKING_CONFLICT; inactive 409 LISTING_NOT_BOOKABLE; own 403 FORBIDDEN; price field 400
+PASS [9 privacy] public list, map, nearby and detail responses contain no exact point or address -- 13 responses checked
+PASS [9 privacy] the public detail page never shows the address; the owner and admin see the exact point
+PASS [9 privacy] booking pickup: hidden while pending, shared with both parties and admin once confirmed, hidden from others -- pending: null; outsider 404, other owner 404, anonymous 401; confirmed: renter/owner/admin exact; cancelled: null
+PASS [9 privacy] confirmed renter sees the exact pin and address in the browser
+PASS [9 privacy] only the listing owner (or admin) can set or change a pickup point -- other owner 403, renter 403, anonymous 401, generated column 400
+PASS [9 privacy] Permissions-Policy allows geolocation for this site only -- camera=(self), microphone=(), geolocation=(self)
+PASS [4 location] place search returns real places inside Nepal from Nominatim, and nothing for nonsense -- Butwal -> Butwal, Rupandehi, Lumbini Province, 32907, Nepal… (2 results); nonsense -> 0 results
+PASS [4 location] choosing a searched place in the UI searches around it -- place=Butwal, Rupandehi, lat=27.7, lng=83.466
+PASS [1 run] no JavaScript errors or console errors in any browser during the run -- 0 console entries total, none unexpected
+
+37 of 37 checks passed

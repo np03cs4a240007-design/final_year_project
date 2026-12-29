@@ -1,0 +1,158 @@
+[
+  {
+    "section": "navigation",
+    "name": "guest: phone bottom bar (375 px) shows only this role's destinations",
+    "ok": true,
+    "detail": "Explore | Map | Log in; targets 64 px high; List action shown"
+  },
+  {
+    "section": "navigation",
+    "name": "guest: desktop header (1366 px) and account menu",
+    "ok": true,
+    "detail": "header: Explore | Map; List equipment -> /register?role=owner"
+  },
+  {
+    "section": "navigation",
+    "name": "renter: phone bottom bar (375 px) shows only this role's destinations",
+    "ok": true,
+    "detail": "Explore | Map | Bookings | Profile; targets 64 px high; List action hidden"
+  },
+  {
+    "section": "navigation",
+    "name": "renter: desktop header (1366 px) and account menu",
+    "ok": true,
+    "detail": "header: Explore | Map | Bookings; menu: Profile and settings | My reports | System status | Log out; Escape closes and returns focus"
+  },
+  {
+    "section": "navigation",
+    "name": "owner: phone bottom bar (375 px) shows only this role's destinations",
+    "ok": true,
+    "detail": "Explore | Map | Bookings | Equipment | Profile; targets 64 px high; List action shown"
+  },
+  {
+    "section": "navigation",
+    "name": "owner: desktop header (1366 px) and account menu",
+    "ok": true,
+    "detail": "header: Explore | Map | Bookings | My Equipment; menu: Profile and settings | Scan a QR code | My reports | System status | Log out; Escape closes and returns focus"
+  },
+  {
+    "section": "navigation",
+    "name": "admin: phone bottom bar (375 px) shows only this role's destinations",
+    "ok": true,
+    "detail": "Explore | Map | Admin | Profile; targets 64 px high; List action hidden"
+  },
+  {
+    "section": "navigation",
+    "name": "admin: desktop header (1366 px) and account menu",
+    "ok": true,
+    "detail": "header: Explore | Map | Admin; menu: Profile and settings | Administration | System status | Log out; Escape closes and returns focus"
+  },
+  {
+    "section": "navigation",
+    "name": "active destination follows the page (owner on a booking page = Bookings)",
+    "ok": true,
+    "detail": "booking page -> Bookings; availability -> Equipment"
+  },
+  {
+    "section": "navigation",
+    "name": "the bottom bar never covers the end of the page (owner listings, 320 px)",
+    "ok": true,
+    "detail": "last content ends at 552 px, bar starts at 575 px"
+  },
+  {
+    "section": "navigation",
+    "name": "owner sidebar collapses to icons and remembers it",
+    "ok": true,
+    "detail": "collapsed width 56 px, labels kept for screen readers, remembered after navigation"
+  },
+  {
+    "section": "access",
+    "name": "renters and owners do not get admin pages; the API refuses them too",
+    "ok": true,
+    "detail": "renter: page refused, API 403; owner: page refused, API 403; guest API 401"
+  },
+  {
+    "section": "access",
+    "name": "admin sees the admin sidebar with the required sections",
+    "ok": true,
+    "detail": "Overview | Users | Listings | Bookings | Payments & Deposits | Disputes and refunds | Reports | Reviews | Audit History"
+  },
+  {
+    "section": "keyboard",
+    "name": "first Tab reaches \"Skip to content\"; focus is visible",
+    "ok": true,
+    "detail": "then \"E\nEquipShare\" with a 2px solid outline"
+  },
+  {
+    "section": "theme",
+    "name": "guest: choosing Dark in the header applies it and keeps it after reload, set before the app renders",
+    "ok": true,
+    "detail": "body background rgba(0, 0, 0, 0); after reload data-theme was \"dark\" before the app rendered"
+  },
+  {
+    "section": "theme",
+    "name": "System follows the device, also when the device setting changes while open",
+    "ok": true,
+    "detail": "device dark -> dark; switched device to light while open -> light"
+  },
+  {
+    "section": "theme",
+    "name": "signed in: choosing Dark on the profile page saves it to the account",
+    "ok": true,
+    "detail": "GET /api/auth/me -> preferences.theme = dark"
+  },
+  {
+    "section": "theme",
+    "name": "signed in: a second browser with no saved theme gets Dark after logging in through the login form",
+    "ok": true,
+    "detail": "light before login -> dark after login; kept after refresh"
+  },
+  {
+    "section": "theme",
+    "name": "signed in: changing to Light on the second browser reaches the first after a reload",
+    "ok": true,
+    "detail": "first browser switched to light after reload"
+  },
+  {
+    "section": "theme",
+    "name": "text and controls meet contrast targets in both themes (measured from the CSS)",
+    "ok": true,
+    "detail": "light: text/bg 13.7, text/surface 14.8, muted/bg 5.9, muted/surface 6.3, muted/raised 5.6, accent/bg 11.3, accent/tint 10, white/primary 12.1, white/danger-solid 7.3, danger/bg 6.8, warn/warn-bg 5.4, danger/danger-bg 6.4, border/surface 1.4 || dark: text/bg 15.5, text/surface 14.1, muted/bg 8.1, muted/surface 7.4, muted/raised 6.5, accent/bg 10.1, accent/tint 7.6, white/primary 6.3, white/danger-solid 6.3, danger/bg 7.9, warn/warn-bg 8.3, danger/danger-bg 6.9, border/surface 1.7"
+  },
+  {
+    "section": "owner",
+    "name": "availability: block dates with the form, then remove them after confirming",
+    "ok": true,
+    "detail": "blocked 2026-12-09–2026-12-11 (booking request then refused with 409), removed after confirmation"
+  },
+  {
+    "section": "owner",
+    "name": "bookings: approve the pending request from the redesigned list, with confirmation",
+    "ok": true,
+    "detail": "booking #4984 is now approved"
+  },
+  {
+    "section": "owner",
+    "name": "payments page lists this owner’s records from the database",
+    "ok": true,
+    "detail": "4 records (fee + deposit for 2 approved bookings), same as the API"
+  },
+  {
+    "section": "owner",
+    "name": "overview figures match the owner’s bookings",
+    "ok": true,
+    "detail": "upcoming pickups 2 = API"
+  },
+  {
+    "section": "account",
+    "name": "phone: log out from the profile page",
+    "ok": true,
+    "detail": "redirected to /login, bottom bar back to guest, session ended on the server (401)"
+  },
+  {
+    "section": "run",
+    "name": "no JavaScript errors in the browser during these checks",
+    "ok": true,
+    "detail": ""
+  }
+]

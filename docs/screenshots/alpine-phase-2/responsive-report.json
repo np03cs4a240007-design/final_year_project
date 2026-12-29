@@ -1,0 +1,212 @@
+[
+ {
+  "page": "/login",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 390,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 390,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 390,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/forgot-password",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/login",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "consoleErrors": 0
+ },
+ {
+  "page": "/register",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "consoleErrors": 0
+ }
+]

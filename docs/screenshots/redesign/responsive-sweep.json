@@ -1,0 +1,1602 @@
+[
+ {
+  "page": "/",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/map?lat=27.673&lng=85.314&radiusKm=10&place=Jawalakhel",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/login",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/register?role=owner",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/rentals",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4983",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/profile",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/reports",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/owner",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/owner/bookings",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/owner/availability?listing=5595",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/owner/payments",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings/new",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4984",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/scan",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/admin",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/admin/users",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/admin/listings",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/admin/bookings",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/admin/payments",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/admin/reports",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/admin/audit",
+  "width": 320,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 320,
+  "errors": 0
+ },
+ {
+  "page": "/",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/map?lat=27.673&lng=85.314&radiusKm=10&place=Jawalakhel",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/login",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/register?role=owner",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/rentals",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4983",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/profile",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/reports",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/bookings",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/availability?listing=5595",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/payments",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings/new",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4984",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/scan",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/users",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/listings",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/bookings",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/payments",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/reports",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/audit",
+  "width": 375,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/map?lat=27.673&lng=85.314&radiusKm=10&place=Jawalakhel",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/login",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/register?role=owner",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/rentals",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4983",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/profile",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/reports",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/owner",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/owner/bookings",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/owner/availability?listing=5595",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/owner/payments",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings/new",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4984",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/scan",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/admin",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/admin/users",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/admin/listings",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/admin/bookings",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/admin/payments",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/admin/reports",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/admin/audit",
+  "width": 430,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 430,
+  "errors": 0
+ },
+ {
+  "page": "/",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/map?lat=27.673&lng=85.314&radiusKm=10&place=Jawalakhel",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/login",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/register?role=owner",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/rentals",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4983",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/profile",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/reports",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/owner",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/owner/bookings",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/owner/availability?listing=5595",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/owner/payments",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings/new",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4984",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/scan",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/admin",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/admin/users",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/admin/listings",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/admin/bookings",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/admin/payments",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/admin/reports",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/admin/audit",
+  "width": 768,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 768,
+  "errors": 0
+ },
+ {
+  "page": "/",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/map?lat=27.673&lng=85.314&radiusKm=10&place=Jawalakhel",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/login",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/register?role=owner",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/rentals",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4983",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/profile",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/reports",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/bookings",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/availability?listing=5595",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/payments",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings/new",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4984",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/scan",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/users",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/listings",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/bookings",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/payments",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/reports",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/audit",
+  "width": 1366,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/map?lat=27.673&lng=85.314&radiusKm=10&place=Jawalakhel",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/login",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/register?role=owner",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/rentals",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4983",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/profile",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/reports",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/owner",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/owner/bookings",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/owner/availability?listing=5595",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/owner/payments",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings/new",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4984",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/scan",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/admin",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/admin/users",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/admin/listings",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/admin/bookings",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/admin/payments",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/admin/reports",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/admin/audit",
+  "width": 1920,
+  "theme": "light",
+  "overflow": false,
+  "scrollWidth": 1920,
+  "errors": 0
+ },
+ {
+  "page": "/",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/map?lat=27.673&lng=85.314&radiusKm=10&place=Jawalakhel",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/login",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/register?role=owner",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/rentals",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4983",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/profile",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/reports",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/bookings",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/availability?listing=5595",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/payments",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings/new",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4984",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/scan",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/users",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/listings",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/bookings",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/payments",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/reports",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/admin/audit",
+  "width": 375,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 375,
+  "errors": 0
+ },
+ {
+  "page": "/",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/map?lat=27.673&lng=85.314&radiusKm=10&place=Jawalakhel",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/login",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/register?role=owner",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/rentals",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4983",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/equipment/5595",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/profile",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/reports",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/bookings",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/availability?listing=5595",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/payments",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/owner/listings/new",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/bookings/4984",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/scan",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/users",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/listings",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/bookings",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/payments",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/reports",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ },
+ {
+  "page": "/admin/audit",
+  "width": 1366,
+  "theme": "dark",
+  "overflow": false,
+  "scrollWidth": 1366,
+  "errors": 0
+ }
+]

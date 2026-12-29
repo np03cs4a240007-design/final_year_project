@@ -1,0 +1,31 @@
+booking ES-URTJWWD (id 4969) requested and approved through the API
+fee recorded paid and refunded by the owner; renter disputed the refund
+  admin mark_held -> 403 PAYMENT_ACTION_FORBIDDEN
+  admin mark_refunded -> 403 PAYMENT_ACTION_FORBIDDEN
+renter filed a booking report and a listing report
+DASHBOARD WITH PENDING ISSUES
+  screenshot 01-dashboard-desktop.png
+  screenshot 02-dashboard-mobile.png
+USERS TABLE
+  screenshot 03-users-table.png
+LISTING MODERATION
+  screenshot 04-listings-table.png
+  screenshot 05-listing-reject-confirmation.png
+  screenshot 06-listing-detail-after-reject.png
+  screenshot 07-listing-detail-mobile.png
+BOOKINGS TABLE
+  screenshot 08-bookings-table.png
+PAYMENTS AND DISPUTES
+  screenshot 09-payment-records.png
+  screenshot 10-disputes-queue.png
+REPORT WITH EVIDENCE; DISPUTE DECISION
+  screenshot 11-report-with-evidence.png
+  screenshot 12-resolve-dispute-dialog.png
+  screenshot 13-report-after-dispute-decision.png
+AUDIT LOG
+  screenshot 14-audit-log.png
+  screenshot 15-audit-log-mobile.png
+FEE RECORD after the decision: status refunded, amount 800.00, acknowledgement dispute_resolved
+AUDIT LOG ROWS (database)
+  2026-10-27T17:55:44.375Z equipment.reject         equipment#5569 {"to":"suspended","from":"active","openBookings":1}
+  2026-10-27T17:55:53.314Z payment.resolve_dispute  payment_record#6143 {"to":"dispute_resolved","from":"disputed","status":"refunded","decision":"renter_upheld","bookingId":4969}

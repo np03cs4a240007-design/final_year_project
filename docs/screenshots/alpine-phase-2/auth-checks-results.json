@@ -1,0 +1,104 @@
+[
+  {
+    "section": "login",
+    "name": "empty form: inline errors on both fields, focus on the first, no request sent",
+    "ok": true,
+    "detail": "\"Enter your email address.\" / \"Enter your password.\"; focus on email; aria-invalid + aria-describedby set"
+  },
+  {
+    "section": "login",
+    "name": "malformed email is caught before sending",
+    "ok": true,
+    "detail": "Enter a valid email address, for example name@example.com."
+  },
+  {
+    "section": "login",
+    "name": "wrong password: the server’s message is shown, the form is kept and usable",
+    "ok": true,
+    "detail": "\"The email address or password is incorrect.\""
+  },
+  {
+    "section": "login",
+    "name": "suspended account: the server’s 403 message is shown",
+    "ok": true,
+    "detail": "This account has been suspended. Contact an EquipShare administrator."
+  },
+  {
+    "section": "login",
+    "name": "server unreachable: a clear connection message, nothing else breaks",
+    "ok": true,
+    "detail": "Could not reach the EquipShare server. Check your connection and try again."
+  },
+  {
+    "section": "login",
+    "name": "show/hide password toggles the field and announces its state",
+    "ok": true,
+    "detail": "password \"Show password\" -> text \"Hide password\""
+  },
+  {
+    "section": "login",
+    "name": "keyboard order: email, Forgot password, password, show/hide, Log in; Enter submits",
+    "ok": true,
+    "detail": "email -> Forgot password? -> password -> Show password -> Log in"
+  },
+  {
+    "section": "login",
+    "name": "loading state: button disabled with \"Logging in…\", a double click sends one request",
+    "ok": true,
+    "detail": "during: disabled, aria-busy, \"Logging in…\"; login requests sent: 1"
+  },
+  {
+    "section": "login",
+    "name": "success: signed in for real (session cookie) and taken to the profile",
+    "ok": true,
+    "detail": "/profile as renter.mvuxth8r@redesign-test.invalid; /login redirects while signed in"
+  },
+  {
+    "section": "login",
+    "name": "from a protected page: \"Log in to continue\", then back to that page",
+    "ok": true,
+    "detail": "\"Log in to continue\" -> /rentals after login"
+  },
+  {
+    "section": "register",
+    "name": "existing email: the server’s message, everything typed is kept",
+    "ok": true,
+    "detail": "An account with this email address already exists."
+  },
+  {
+    "section": "register",
+    "name": "\"List equipment\" link pre-selects the owner account; registering signs in as an owner",
+    "ok": true,
+    "detail": "owner pre-selected; account created and signed in as owner"
+  },
+  {
+    "section": "password help",
+    "name": "Forgot password page is reachable from login, honest, and links back",
+    "ok": true,
+    "detail": "says reset by email is not available; no form; Back to log in works"
+  },
+  {
+    "section": "mobile",
+    "name": "with the phone keyboard open (375 × 360 visible) the whole form can be reached and no bar covers it",
+    "ok": true,
+    "detail": "no fixed bars; page scrolls; Log in button reachable; no horizontal overflow"
+  },
+  {
+    "section": "theme",
+    "name": "auth pages: theme menu works and the choice is kept",
+    "ok": true,
+    "detail": "Dark chosen on /register, still dark on /login"
+  },
+  {
+    "section": "theme",
+    "name": "contrast of the Alpine tokens in both themes (measured from the CSS)",
+    "ok": true,
+    "detail": "light: text/bg 12.9, text/surface 14.1, muted/bg 5.3, muted/surface 5.8, muted/surface-2 4.8, accent/bg 7, accent/mist 6, muted/mist 4.5, on-primary/primary 7.6, danger/surface 7.3, danger/danger-bg 6.4, control-border/surface 3.4 || dark: text/bg 14.5, text/surface 12.3, muted/bg 7.7, muted/surface 6.6, muted/surface-2 6.1, accent/bg 9.1, accent/mist 6.1, muted/mist 5.2, on-primary/primary 6.6, danger/surface 6.1, danger/danger-bg 6.4, control-border/surface 3.3"
+  },
+  {
+    "section": "run",
+    "name": "no JavaScript errors during these checks",
+    "ok": true,
+    "detail": ""
+  }
+]

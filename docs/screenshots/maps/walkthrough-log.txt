@@ -1,0 +1,32 @@
+test listing 5573 created through the API; exact point 27.678412, 85.316233; approx {"latitude":27.675,"longitude":85.315,"precisionKm":0.8}
+  public GET /api/equipment/5573: contains exact point? false; contains address? false
+  public GET /api/equipment/map: contains exact point? false; contains address? false
+  public GET /api/equipment?lat=27.68&lng=85.32&radiusKm=5: contains exact point? false; contains address? false
+MAP VIEW, NO LOCATION (anonymous visitor)
+  screenshot 01-map-view-desktop.png
+LOCATION PERMISSION DENIED
+  screenshot 02-location-denied.png
+LOCATION GRANTED (emulated position at Jawalakhel)
+  URL after choosing the location: ?lat=27.673&lng=85.314&radiusKm=10&place=your+location&view=map
+  screenshot 03-nearby-map.png
+  screenshot 04-marker-preview.png
+LIST VIEW WITH DISTANCES
+  screenshot 05-nearby-list.png
+PLACE SEARCH (real OpenStreetMap Nominatim request through the server)
+  screenshot 06-place-search-results.png
+  screenshot 07-pokhara-map.png
+NO NEARBY RESULTS
+  screenshot 08-no-nearby-results.png
+MOBILE MAP VIEW
+  screenshot 09-map-mobile.png
+TILES BLOCKED (map loading error)
+  screenshot 10-tiles-blocked.png
+LISTING DETAILS: APPROXIMATE AREA ONLY
+  public detail page shows the address? false
+  screenshot 11-detail-approx-area.png
+BOOKING: PENDING (approximate) THEN CONFIRMED (exact)
+  screenshot 12-booking-pending-approx.png
+  screenshot 13-booking-confirmed-exact.png
+OWNER: PICKUP POINT PICKER
+  screenshot 14-owner-picker-swapped-error.png
+  screenshot 15-owner-picker-saved.png

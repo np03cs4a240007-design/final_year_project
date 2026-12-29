@@ -1,0 +1,224 @@
+[
+  {
+    "section": "1 run",
+    "name": "API health reports the database and all migrations applied",
+    "ok": true,
+    "detail": "migrations applied: 21"
+  },
+  {
+    "section": "1 run",
+    "name": "Vite frontend serves the app shell",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "2 tiles",
+    "name": "map view loads tiles from the configured provider (tile.openstreetmap.org)",
+    "ok": true,
+    "detail": "12 tiles loaded, 12 tile responses all HTTP 200, attribution \"Leaflet | © OpenStreetMap contributors\""
+  },
+  {
+    "section": "3 data",
+    "name": "markers on the map equal the listings in the database (grouped by approximate point)",
+    "ok": true,
+    "detail": "12 markers = 12 database groups"
+  },
+  {
+    "section": "3 data",
+    "name": "hidden listings (no point, inactive, suspended owner) have no marker",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "3 data",
+    "name": "the map follows database changes: a moved point and a deactivated listing",
+    "ok": true,
+    "detail": "moved listing re-grouped, deactivated listing removed"
+  },
+  {
+    "section": "3 data",
+    "name": "no listing data is hard-coded in the frontend source",
+    "ok": true,
+    "detail": "100 source files scanned"
+  },
+  {
+    "section": "4 location",
+    "name": "permission DENIED: explained, nothing searched, alternatives offered",
+    "ok": true,
+    "detail": "URL unchanged (?view=map)"
+  },
+  {
+    "section": "4 location",
+    "name": "position UNAVAILABLE: explained, nothing searched",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "4 location",
+    "name": "permission GRANTED: the emulated position becomes the search point (rounded to 3 decimals)",
+    "ok": true,
+    "detail": "URL lat=27.505 lng=83.455 radiusKm=10"
+  },
+  {
+    "section": "4 location",
+    "name": "outside Nepal: refused with an explanation",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "5 distance",
+    "name": "radius 2 km: exactly the listings whose approximate point is within it, nearest first, correct distances",
+    "ok": true,
+    "detail": "near-drill 1.1 km (independent 1.11)"
+  },
+  {
+    "section": "5 distance",
+    "name": "radius 5 km: exactly the listings whose approximate point is within it, nearest first, correct distances",
+    "ok": true,
+    "detail": "near-drill 1.1 km (independent 1.11), camera 4.6 km (independent 4.56)"
+  },
+  {
+    "section": "5 distance",
+    "name": "radius 10 km: exactly the listings whose approximate point is within it, nearest first, correct distances",
+    "ok": true,
+    "detail": "near-drill 1.1 km (independent 1.11), camera 4.6 km (independent 4.56), mid-drill 6.8 km (independent 6.82)"
+  },
+  {
+    "section": "5 distance",
+    "name": "radius 25 km: exactly the listings whose approximate point is within it, nearest first, correct distances",
+    "ok": true,
+    "detail": "near-drill 1.1 km (independent 1.11), camera 4.6 km (independent 4.56), mid-drill 6.8 km (independent 6.82), far-drill 21.1 km (independent 21.15)"
+  },
+  {
+    "section": "5 distance",
+    "name": "radius 50 km: exactly the listings whose approximate point is within it, nearest first, correct distances",
+    "ok": true,
+    "detail": "near-drill 1.1 km (independent 1.11), camera 4.6 km (independent 4.56), mid-drill 6.8 km (independent 6.82), far-drill 21.1 km (independent 21.15)"
+  },
+  {
+    "section": "5 distance",
+    "name": "approximate points are within 0.8 km of the exact points",
+    "ok": true,
+    "detail": "offsets 0.60, 0.66, 0.22, 0.30 km"
+  },
+  {
+    "section": "5 distance",
+    "name": "the UI shows the same distances and changes results when the radius changes",
+    "ok": true,
+    "detail": "5 km: 2 shown; 50 km adds far-drill"
+  },
+  {
+    "section": "6 filters",
+    "name": "category filter (photography gear) via API and UI map",
+    "ok": true,
+    "detail": "one marker: camera"
+  },
+  {
+    "section": "6 filters",
+    "name": "price filter (Rs. 450–1000 per day) via the UI form",
+    "ok": true,
+    "detail": "mid-drill (900) and far-drill (600) only"
+  },
+  {
+    "section": "6 filters",
+    "name": "availability filter: blocked and booked listings excluded with \"available only\", flagged otherwise",
+    "ok": true,
+    "detail": "without filter: {\"camera\":\"available\",\"far-drill\":\"available\",\"near-drill\":\"unavailable\",\"mid-drill\":\"unavailable\"}; with available=true: camera,far-drill"
+  },
+  {
+    "section": "6 filters",
+    "name": "availability filter without dates is refused by the server",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "7 marker",
+    "name": "clicking a marker opens a preview of that listing, and its link opens the correct details page",
+    "ok": true,
+    "detail": "popup: No photo yet /  / vmmvr1ctjp far-drill (temporary verification listing); opened /equipment/5584"
+  },
+  {
+    "section": "7 marker",
+    "name": "markers are keyboard reachable (focusable with an accessible name)",
+    "ok": true,
+    "detail": "4 markers, tabindex 0, role button"
+  },
+  {
+    "section": "8 booking",
+    "name": "renter goes from the map to a booking request; price and status come from the server",
+    "ok": true,
+    "detail": "booking #4976: pending, Rs. 1200.00 + 1000.00 deposit (server-calculated)"
+  },
+  {
+    "section": "8 booking",
+    "name": "a second renter cannot book overlapping dates: UI shows unavailable, API refuses",
+    "ok": true,
+    "detail": "UI: not available; API: 409 BOOKING_CONFLICT"
+  },
+  {
+    "section": "8 booking",
+    "name": "after approval, overlap is still refused; an adjacent period is accepted",
+    "ok": true,
+    "detail": "overlap 409 BOOKING_CONFLICT; adjacent 201"
+  },
+  {
+    "section": "8 booking",
+    "name": "owner-blocked dates, an inactive listing, own listing and a client-sent price are all refused",
+    "ok": true,
+    "detail": "blocked 409 BOOKING_CONFLICT; inactive 409 LISTING_NOT_BOOKABLE; own 403 FORBIDDEN; price field 400"
+  },
+  {
+    "section": "9 privacy",
+    "name": "public list, map, nearby and detail responses contain no exact point or address",
+    "ok": true,
+    "detail": "13 responses checked"
+  },
+  {
+    "section": "9 privacy",
+    "name": "the public detail page never shows the address; the owner and admin see the exact point",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "9 privacy",
+    "name": "booking pickup: hidden while pending, shared with both parties and admin once confirmed, hidden from others",
+    "ok": true,
+    "detail": "pending: null; outsider 404, other owner 404, anonymous 401; confirmed: renter/owner/admin exact; cancelled: null"
+  },
+  {
+    "section": "9 privacy",
+    "name": "confirmed renter sees the exact pin and address in the browser",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "9 privacy",
+    "name": "only the listing owner (or admin) can set or change a pickup point",
+    "ok": true,
+    "detail": "other owner 403, renter 403, anonymous 401, generated column 400"
+  },
+  {
+    "section": "9 privacy",
+    "name": "Permissions-Policy allows geolocation for this site only",
+    "ok": true,
+    "detail": "camera=(self), microphone=(), geolocation=(self)"
+  },
+  {
+    "section": "4 location",
+    "name": "place search returns real places inside Nepal from Nominatim, and nothing for nonsense",
+    "ok": true,
+    "detail": "Butwal -> Butwal, Rupandehi, Lumbini Province, 32907, Nepal… (2 results); nonsense -> 0 results"
+  },
+  {
+    "section": "4 location",
+    "name": "choosing a searched place in the UI searches around it",
+    "ok": true,
+    "detail": "place=Butwal, Rupandehi, lat=27.7, lng=83.466"
+  },
+  {
+    "section": "1 run",
+    "name": "no JavaScript errors or console errors in any browser during the run",
+    "ok": true,
+    "detail": "0 console entries total, none unexpected"
+  }
+]

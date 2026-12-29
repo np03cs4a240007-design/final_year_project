@@ -1,0 +1,19 @@
+PASS [landing] guests get the landing page with the agreed headline and description -- header: Explore | How it works | List your equipment + Sign in + Get started
+PASS [search] hero search (name + category + city) opens Explore with those filters and the API’s results -- ?q=drill&category=power-tools&city=Lalitpur -> 1 result(s), same as the API: Bosch GSB 13 RE impact drill
+PASS [search] an empty search opens all equipment
+PASS [categories] categories are the API’s, and each opens its filtered Explore page -- 5 categories from the API; Photography gear -> 2 listings, same as the API
+PASS [featured] featured listings are the API’s newest active listings, each linking to its details -- 8 listings match the API in order; first opens /equipment/94
+PASS [featured] phones show four featured listings, wider screens all eight -- phone 4, desktop 8
+PASS [states] API failure: listings show an error with "Try again", which recovers -- error shown; Try again loaded the listings
+PASS [states] no listings: an empty state with a "List your equipment" action (API answer replaced in the browser only) -- empty state shown; action -> /register?role=owner
+PASS [routing] old marketplace links on "/" are sent on with their filters -- /explore?q=drill&category=power-tools | /map?lat=27.67&lng=85.31&radiusKm=10&place=Test
+PASS [routing] signed-in people are taken from "/" to Explore -- / -> /explore
+PASS [navigation] every header and footer link leads to a real page (no "not found") -- #how-it-works ok, / ok, /explore ok, /register?role=owner ok, /login ok, /register ok, /map ok, /status ok
+PASS [navigation] phone menu: opens and closes with the button and Escape, links work, "How it works" scrolls to its section -- open/Escape/close ok; section top at 80 px under the header; menu targets 44/44/44/44/44 px
+PASS [navigation] owner call-to-action leads to an owner sign-up -- /register?role=owner with owner pre-selected
+PASS [keyboard] Tab reaches "Skip to content" first, then the logo and links in order -- Skip to content -> E
+EquipShare -> Explore -> How it works -> List your equipment
+PASS [mobile] phone (375 px): search usable and submits -- submitted to /explore?q=tent (true)
+PASS [run] no JavaScript errors during these checks
+
+16 of 16 checks passed

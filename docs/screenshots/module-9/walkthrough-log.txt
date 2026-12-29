@@ -1,0 +1,36 @@
+booking ES-REENQTB (id 4563) requested and approved through the API
+RENTER FILES A REPORT IN THE BROWSER
+  screenshot 01-renter-report-dialog.png
+  screenshot 02-renter-my-reports-open.png
+ADMIN DASHBOARD
+  screenshot 03-admin-dashboard-desktop.png
+  screenshot 04-admin-dashboard-mobile.png
+REPORT HANDLING
+  screenshot 05-admin-report-queue.png
+  screenshot 06-admin-resolve-confirmation.png
+  screenshot 07-admin-report-resolved.png
+LISTING MODERATION
+  screenshot 08-admin-suspend-listing-dialog.png
+  screenshot 09-admin-listings-after-suspension.png
+ACCOUNT SUSPENSION
+  screenshot 10-admin-suspend-account-dialog.png
+  screenshot 11-admin-user-suspended-history-kept.png
+  owner's existing session after suspension: GET /auth/me -> 401
+  owner login while suspended -> 403 ACCOUNT_SUSPENDED
+  renter can still open booking ES-REENQTB: status approved
+INSPECTION AND AUDIT
+  screenshot 12-admin-bookings.png
+  screenshot 13-admin-audit-log.png
+REPORTER SEES THE OUTCOME; NON-ADMINS ARE REFUSED
+  screenshot 14-renter-report-outcome.png
+  screenshot 15-renter-blocked-from-admin.png
+  renter GET /api/admin/dashboard -> 403 FORBIDDEN
+  renter GET /api/admin/users -> 403 FORBIDDEN
+  renter GET /api/admin/reports/29 -> 403 FORBIDDEN
+  owner report #31 stays open for review
+AUDIT LOG ROWS (database)
+  2026-10-27T11:41:32.234Z report.note            user_report#29 "Checked the listing text and photos; asked the owner to confirm the accessories."
+  2026-10-27T11:41:33.530Z report.status_change   user_report#29 "Listing showed a different model. Listing suspended until the owner corrects the photos and accessories."
+  2026-10-27T11:41:36.683Z equipment.status_change equipment#5135 "Photos show a different model than the one offered (report resolved)."
+  2026-10-27T11:41:39.745Z user.suspend           user#2325 "Owner did not respond to two reports within 48 hours."
+BOOKING ES-REENQTB after listing + account suspension: approved (unchanged)
